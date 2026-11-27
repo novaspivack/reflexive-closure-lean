@@ -9,8 +9,7 @@ This repository is part of the **Reflexive Reality** research program by [Nova S
 
 | Link | Description |
 |------|-------------|
-| [Research page](https://www.novaspivack.com/research/) | Full index of all papers, programs, and Lean archives |
-| [Full abstracts](https://novaspivack.github.io/research/abstracts/#abs-b1-nems) | Complete abstract for this library's papers |
+| [Research abstracts (notice)](https://novaspivack.github.io/research/abstracts/) | Temporary notice while the public abstracts index is revised during an ongoing audit; per-record Zenodo DOIs remain the authoritative citations |
 | [Zenodo program hub](https://doi.org/10.5281/zenodo.19429270) | Citable DOI hub for the NEMS program |
 
 All results are machine-checked in Lean 4 with a zero-sorry policy on proof targets.
@@ -67,7 +66,7 @@ lake build
 
 ## Papers
 
-Papers 52–70 of the NEMS suite are published on Zenodo as standalone preprints. This repo is the Lean artifact. See [MANIFEST.md](MANIFEST.md) for theorem tables and module layout, and [novaspivack.com/research](https://www.novaspivack.com/research) for DOI links.
+Papers 52–70 of the NEMS suite are published on Zenodo as standalone preprints. This repo is the Lean artifact. See [MANIFEST.md](MANIFEST.md) for theorem tables and module layout, and [Zenodo program hub](https://doi.org/10.5281/zenodo.19429270) for DOI links.
 
 ## License
 
